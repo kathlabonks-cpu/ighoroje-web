@@ -2351,7 +2351,7 @@
             }
 
             section {
-                padding: 4.5rem 0;
+                padding: 4rem 0;
             }
 
             .hero {
@@ -2416,15 +2416,124 @@
 
         @media (max-width: 600px) {
             .container {
-                padding: 0 1.25rem;
+                padding: 0 1.125rem;
+            }
+
+            section,
+            .brands-section {
+                padding: 3.5rem 0;
+            }
+
+            .hero {
+                padding: 0;
+            }
+
+            .hero-content {
+                padding: 2.75rem 0;
+            }
+
+            .section-head {
+                margin-bottom: 2.25rem;
+            }
+
+            .section-head h2 {
+                margin-top: 1rem;
+            }
+
+            .section-head p {
+                margin-top: 0.875rem;
+                font-size: 0.9375rem;
+            }
+
+            .header-inner {
+                gap: 0.75rem;
+                padding: 0.65rem 0;
+            }
+
+            .header-cta {
+                gap: 0.4rem;
+            }
+
+            .header-cta .btn {
+                width: 40px;
+                height: 40px;
+                padding: 0;
+                justify-content: center;
             }
 
             .product-grid {
-                grid-template-columns: 1fr;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 0.75rem;
+            }
+
+            .product-card .body {
+                padding: 0.9rem;
+            }
+
+            .product-card .body h3 {
+                font-size: 1.125rem;
+                line-height: 1.2;
+            }
+
+            .product-card .body .desc {
+                font-size: 0.8rem;
+            }
+
+            .product-card .body .wa-link {
+                padding: 0.65rem 0.7rem;
+                font-size: 0.75rem;
+            }
+
+            .chat-links {
+                gap: 0.25rem;
+            }
+
+            .product-card .chat-link {
+                min-height: 40px;
+                gap: 0.15rem;
+                padding: 0.65rem 0.1rem;
+                font-size: 0.625rem;
+            }
+
+            .product-card .chat-link .ico {
+                width: 12px;
+                height: 12px;
+                flex-shrink: 0;
             }
 
             .brands-grid {
                 grid-template-columns: 1fr 1fr;
+                gap: 0.75rem;
+                margin-top: 1.75rem;
+            }
+
+            .brand-tile {
+                padding: 1.9rem 0.65rem 1rem;
+                border-radius: 12px;
+            }
+
+            .brand-count-badge {
+                top: 0.55rem;
+                right: 0.5rem;
+                padding: 0.2rem 0.45rem;
+                font-size: 0.6rem;
+            }
+
+            .brand-tile .b-name {
+                font-size: 1.35rem;
+            }
+
+            .brand-tile .b-tag {
+                font-size: 0.56rem;
+                letter-spacing: 0.1em;
+                margin-bottom: 0.9rem;
+            }
+
+            .brand-action-pill {
+                padding: 0.4rem 0.65rem;
+                font-size: 0.6875rem;
+            }
+
             .brand-shop-cta {
                 align-items: flex-start;
                 flex-direction: column;
@@ -2437,6 +2546,31 @@
                 min-height: 42px;
             }
 
+            .product-note {
+                align-items: flex-start;
+                border-radius: 12px;
+                line-height: 1.45;
+            }
+
+            .product-note .ico {
+                flex-shrink: 0;
+                margin-top: 0.15rem;
+            }
+
+            .hero-cta {
+                gap: 0.625rem;
+            }
+
+            .fab-whatsapp {
+                width: 50px;
+                height: 50px;
+                right: 1rem;
+                bottom: 1rem;
+            }
+
+            .fab-whatsapp .ico {
+                width: 26px;
+                height: 26px;
             }
 
             .about-features {
@@ -2446,9 +2580,9 @@
             .hero-meta {
                 display: grid;
                 grid-template-columns: repeat(2, 1fr);
-                gap: 1.5rem 2rem;
-                margin-top: 3.5rem;
-                padding-top: 2rem;
+                gap: 1.25rem 1rem;
+                margin-top: 2.25rem;
+                padding-top: 1.5rem;
                 border-top: 1px solid rgba(6, 18, 38, 0.1);
             }
 
@@ -2486,6 +2620,14 @@
             .hero-cta .btn {
                 flex: 1;
                 justify-content: center;
+                padding: 0.8rem 0.9rem;
+                font-size: 0.8125rem;
+            }
+        }
+
+        @media (max-width: 360px) {
+            .product-grid {
+                grid-template-columns: 1fr;
             }
         }
 
