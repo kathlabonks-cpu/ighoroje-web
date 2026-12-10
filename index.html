@@ -295,11 +295,45 @@
             position: sticky;
             top: 0;
             z-index: 100;
-            transition: box-shadow 250ms var(--ease);
+            transition: background-color 250ms var(--ease), border-color 250ms var(--ease), box-shadow 250ms var(--ease);
         }
 
         .site-header.scrolled {
             box-shadow: 0 6px 24px rgba(11, 37, 69, 0.08);
+        }
+
+        @media (min-width: 901px) {
+            .site-header.scrolled {
+                background: rgba(6, 18, 38, 0.72);
+                border-color: rgba(255, 255, 255, 0.08);
+                -webkit-backdrop-filter: blur(14px);
+                backdrop-filter: blur(14px);
+                box-shadow: 0 6px 20px rgba(6, 18, 38, 0.12);
+            }
+
+            .site-header.scrolled .nav a {
+                color: rgba(255, 255, 255, 0.76);
+            }
+
+            .site-header.scrolled .nav a:hover,
+            .site-header.scrolled .nav a.active {
+                color: #fff;
+            }
+
+            .site-header.scrolled .nav a.active::after {
+                background: var(--whatsapp);
+            }
+
+            .site-header.scrolled .header-cta .btn-outline {
+                color: rgba(255, 255, 255, 0.9);
+                border-color: rgba(255, 255, 255, 0.32);
+            }
+
+            .site-header.scrolled .header-cta .btn-outline:hover {
+                color: #fff;
+                border-color: rgba(255, 255, 255, 0.65);
+                background: rgba(255, 255, 255, 0.08);
+            }
         }
 
         .header-inner {
@@ -3558,13 +3592,15 @@
         }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
         revealEls.forEach(el => io.observe(el));
 
-        // Header shadow on scroll
+        // Header state on scroll
         const header = document.getElementById('siteHeader');
         const onScroll = () => {
-            if (window.scrollY > 12) header.classList.add('scrolled');
+            const threshold = window.matchMedia('(min-width: 901px)').matches ? 120 : 12;
+            if (window.scrollY > threshold) header.classList.add('scrolled');
             else header.classList.remove('scrolled');
         };
         window.addEventListener('scroll', onScroll, { passive: true });
+        window.addEventListener('resize', onScroll, { passive: true });
         onScroll();
         // ===== BRAND CATALOG MODAL =====
         // ===== REAL-TIME SUPABASE BRAND CATALOGS =====
