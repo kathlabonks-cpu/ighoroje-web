@@ -1217,6 +1217,30 @@
             transform: translateX(3px);
         }
 
+        .brand-shop-cta {
+            max-width: 860px;
+            margin: 2rem auto 0;
+            padding: 1rem 1.25rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            background: rgba(232, 238, 246, 0.55);
+            border: 1px solid var(--navy-100);
+            border-radius: 12px;
+        }
+
+        .brand-shop-cta p {
+            color: var(--ink-500);
+            font-size: 0.875rem;
+        }
+
+        .brand-shop-cta .btn {
+            padding: 0.65rem 1rem;
+            font-size: 0.8125rem;
+            flex-shrink: 0;
+        }
+
         /* ============ SERVICES ============ */
         .services-section {
             background: var(--navy-900);
@@ -2401,6 +2425,18 @@
 
             .brands-grid {
                 grid-template-columns: 1fr 1fr;
+            .brand-shop-cta {
+                align-items: flex-start;
+                flex-direction: column;
+                gap: 0.75rem;
+                margin-top: 1.5rem;
+                padding: 1rem;
+            }
+
+            .brand-shop-cta .btn {
+                min-height: 42px;
+            }
+
             }
 
             .about-features {
@@ -3118,6 +3154,14 @@
                         Click any brand below to view in-stock models, photos & instant enquiry options
                     </span>
                 </div>
+            </div>
+
+            <div class="brand-shop-cta reveal">
+                <p>Found a brand you love? Ask us about availability, delivery and pricing.</p>
+                <a href="https://wa.me/2348037932842?text=Hello%20IGHOROJE%20INTERNATIONAL%20ENTERPRISE%2C%20I%27d%20like%20to%20shop%20your%20brand%20catalogs."
+                    target="_blank" rel="noopener" class="btn btn-outline">
+                    Shop on WhatsApp <span aria-hidden="true">→</span>
+                </a>
             </div>
 
             <div class="brands-grid reveal">
